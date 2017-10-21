@@ -13,20 +13,18 @@
 1. title
 2. company
 3. location
-4. duration: Duration
-5. description
-6. links
+4. description
+5. links
+6. startDate
+7. endDate
 
 ### Education
 1. school
 2. degree
-3. duration: Duration
-4. description
-5. links
+3. description
+4. links
+5. startDate
+6. endDate
 
 ### Skill
 1. title
-
-### Duration
-1. from
-2. to
