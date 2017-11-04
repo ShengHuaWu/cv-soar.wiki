@@ -3,3 +3,4 @@ Any files in the `Public` folder will be served by default if no routes have bee
 
 ### Reference
 [How to server static files](https://stackoverflow.com/questions/38313470/how-to-serve-static-files-using-vapor)
+[Saving uploaded file](https://github.com/vapor/vapor/issues/730)
