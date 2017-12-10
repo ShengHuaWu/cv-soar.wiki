@@ -1,6 +1,8 @@
 ## UnAuthenticated
 
-### Signup
+<details>
+<summary>Signup</summary>
+
 method: `POST`
 
 path: `/users/signup`
@@ -14,9 +16,7 @@ password: String
 ```
 * All of them are required.
 
-<details>
-<summary>parameters example</summary>
-
+parameters example:
 ```
 {
     "last_name": "Wu",
@@ -26,11 +26,7 @@ password: String
 }
 ```
 
-</details>
-
-<details>
-<summary>success response example</summary>
-
+success response example:
 ```
 {
     "user": {
@@ -46,7 +42,9 @@ password: String
 
 </details>
 
-### Login
+<details>
+<summary>Login</summary>
+
 method: `POST`
 
 path: `/users/login`
@@ -58,9 +56,7 @@ password: String
 ```
 * All of them are required.
 
-<details>
-<summary>parameters example</summary>
-
+parameters example:
 ```
 {
     "email": "my_email@hotmail.com",
@@ -68,11 +64,7 @@ password: String
 }
 ```
 
-</details>
-
-<details>
-<summary>success response example</summary>
-
+success response example:
 ```
 {
     "user": {
