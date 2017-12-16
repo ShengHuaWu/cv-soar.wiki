@@ -82,6 +82,8 @@ success response example:
 
 ## Authenticated
 
+### User
+
 <details>
 <summary>Get user info</summary>
 
@@ -139,7 +141,6 @@ success response example:
     }
 }
 ```
-
 </detail>
 
 
