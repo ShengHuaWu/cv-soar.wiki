@@ -1,7 +1,4 @@
-## UnAuthenticated
-
-<details>
-<summary>Signup</summary>
+### Signup
 
 method: `POST`
 
@@ -40,10 +37,7 @@ success response example:
 }
 ```
 
-</details>
-
-<details>
-<summary>Login</summary>
+### Login
 
 method: `POST`
 
