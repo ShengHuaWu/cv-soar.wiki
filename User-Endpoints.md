@@ -92,3 +92,38 @@ success response example:
     }
 }
 ```
+
+### Update user avatar
+
+method: `POST`
+
+path: `/users/:id/avatar`
+
+parameters:
+```
+avatar: data
+extension: String
+```
+* All parameters are required.
+
+parameters example:
+```
+{
+    "avatar": my_avatar_file,
+    "extension": "png"
+}
+```
+
+success response example:
+```
+{
+    "user": {
+        "id": 1,
+        "last_name": "Wu",
+        "first_name": "ShengHua",
+        "email": "my_email@hotmail.com",
+        "avatar": "0987654321",
+        "token": "tgb456rfv829"
+    }
+}
+```
