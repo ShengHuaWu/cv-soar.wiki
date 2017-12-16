@@ -9,10 +9,10 @@ success response example:
 {
     "user": {
         "last_name": "Wu",
-        "email": "shenghua.wu@conichi.com",
+        "email": "shenghua.wu@hotmail.com",
         "id": "1",
         "first_name": "ShengHua",
-        "token": "F6B87151-6F45-43DB-B9DC-8F14721E9427",
+        "token": "0987654321",
         "educations": [
             {
                 "id": 1,
