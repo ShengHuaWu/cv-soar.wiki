@@ -2,7 +2,7 @@
 
 method: `GET`
 
-path: `/users/:id/experiences`
+path: `/users/:user_id/experiences`
 
 success response example
 
@@ -24,11 +24,11 @@ success response example
 }
 ```
 
-### Create an experience 
+### Create an experience of a user
 
 method: `POST`
 
-path: `/users/:id/experiences`
+path: `/users/:user_id/experiences`
 
 parameters:
 
@@ -65,6 +65,30 @@ success response example:
         "title": "iOS Developer",
         "links": "",
         "user_id": "1",
+        "company": "Nogle",
+        "start_date": "2015-07-01T00:00:00.000Z",
+        "end_date": "2016-07-01T00:00:00.000Z"
+    }
+}
+```
+
+### Delete an experience of a user
+
+method: `DELETE`
+
+path: `/user/:user_id/experiences/:experience_id`
+
+success response example:
+
+```
+{
+    "experience": {
+        "location": "Taipei City, Taiwan",
+        "id": "2",
+        "description": "",
+        "title": "iOS Developer",
+        "links": "",
+        "user_id": 1,
         "company": "Nogle",
         "start_date": "2015-07-01T00:00:00.000Z",
         "end_date": "2016-07-01T00:00:00.000Z"
