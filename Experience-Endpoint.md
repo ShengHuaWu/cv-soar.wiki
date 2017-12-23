@@ -1,4 +1,4 @@
-### Get all experience of a user
+### Get all experiences of a user
 
 method: `GET`
 
@@ -21,5 +21,53 @@ success response example
             "end_date": null
         }
     ]
+}
+```
+
+### Create an experience 
+
+method: `POST`
+
+path: `/users/:id/experiences`
+
+parameters:
+
+```
+title: String
+company: String
+location: String
+start_date: timestamp
+end_date: timestamp
+user_id: Int
+```
+
+parameter example:
+
+```
+{
+	"title": "iOS Developer",
+	"company": "Nogle",
+	"location": "Taipei City, Taiwan",
+	"start_date": 1435708800,
+	"end_date": 1467331200,
+	"user_id": "1"
+}
+```
+
+success response example:
+
+```
+{
+    "experience": {
+        "location": "Taipei City, Taiwan",
+        "id": "2",
+        "description": "",
+        "title": "iOS Developer",
+        "links": "",
+        "user_id": "1",
+        "company": "Nogle",
+        "start_date": "2015-07-01T00:00:00.000Z",
+        "end_date": "2016-07-01T00:00:00.000Z"
+    }
 }
 ```
